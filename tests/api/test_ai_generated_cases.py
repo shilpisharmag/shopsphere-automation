@@ -4,6 +4,7 @@ import pytest, requests
 from jsonschema import validate, ValidationError
 from data.schemas.product_response_schema import PRODUCT_RESPONSE_SCHEMA
 import allure
+import os
 
 #BASE_URL = "http://127.0.0.1:5001"
 
