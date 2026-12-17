@@ -26,6 +26,12 @@ jobs:
               run: | 
                python -m pip install --upgrade pip
                pip install -r requirements.txt
+              
+            - name: Install MCP agent dependencies
+              run: python -m pip install -r mcp/requirements.txt
+
+            - name: Run MCP report checks
+              run: python -m pytest mcp/tests -q
             
             - name: Install Playwright
               run: |
